@@ -16,7 +16,10 @@ title: Home
 
   <section class="hero" id="about">
     <div>
-      <h1 class="hero-title">DongJo Kim</h1>
+      <div class="hero-title-row">
+        <img class="hero-avatar" src="assets/images/avatar_djkim.png" alt="DongJo Kim" />
+        <h1 class="hero-title">DongJo Kim</h1>
+      </div>
       <p class="hero-subtitle">
         Experimental high-energy and nuclear physics researcher focused on the
         Quark Gluon Plasma, flow physics, and Bayesian analysis.
