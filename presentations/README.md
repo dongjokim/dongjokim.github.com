@@ -1,4 +1,4 @@
-![Conference talks banner](../assets/images/conference_talks_banner.png)
+<img src="../assets/images/conference_talks_banner.png" alt="Conference talks banner" width="70%" style="height:auto;" />
 
 ### 2026
 *  "Bayesian Inference for Heavy-Ion Collisions: Opportunities and Challenges"
