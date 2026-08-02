@@ -34,6 +34,7 @@ title: Home
         <a class="button primary" href="documents/djkim_cv.pdf">Download CV</a>
         <a class="button" href="presentations/">Presentations</a>
         <a class="button" href="https://scholar.google.com/citations?user=waNfRX0AAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+        <a class="button" href="https://www.linkedin.com/in/dongjo-kim-1a808911b/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a class="button" href="mailto:djkim@jyu.fi">Email</a>
       </div>
     </div>
@@ -177,8 +178,8 @@ title: Home
       <div class="card">
         <div class="timeline-item">
           <strong>CERN ALICE (2006-present)</strong>
-          <span class="muted">Flow Physics Working Group Convenor</span>
           <ul class="list">
+            <li>Active on PWG-CF (Correlations and Flow) and PWG-JE (Jets)</li>
             <li>Regular presence at CERN (30% time commitment)</li>
             <li>Leading Finnish Grid project within WLCG</li>
           </ul>
@@ -251,6 +252,7 @@ title: Home
       <ul class="list">
         <li>Email: <a href="mailto:djkim@jyu.fi">djkim@jyu.fi</a></li>
         <li>Google Scholar: <a href="https://scholar.google.com/citations?user=waNfRX0AAAAJ" target="_blank" rel="noopener noreferrer">waNfRX0AAAAJ</a></li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/dongjo-kim-1a808911b/" target="_blank" rel="noopener noreferrer">DongJo Kim</a></li>
         <li>Phone: +358-050-313-7868</li>
         <li>Location: Department of Physics, University of Jyväskylä, Finland</li>
       </ul>
