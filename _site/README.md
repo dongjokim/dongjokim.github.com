@@ -29,7 +29,8 @@ My work is closely related to experiments at the Brookhaven Heavy-ion facility (
 
 ### 📖 Publication Resources
 - [InspireHEP Profile](http://inspirehep.net/search?ln=en&ln=en&p=find+a+D.J+Kim&of=hb&action_search=Search&sf=&so=d&rm=&rg=25&sc=0)
-- [Selected Publications List (Oct 2022)](documents/PublicationList_djkim_20221009.pdf)
+- [Five Selected Scientific Publications](documents/PublicationList_selected.pdf)
+- [List of Scientific Publications](documents/3.paper_list.pdf)
 
 ## 💼 Professional Experience
 ### 🔬 CERN ALICE (2006-present)

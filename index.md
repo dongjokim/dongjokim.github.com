@@ -158,13 +158,13 @@ title: Home
             </a>
           </li>
           <li>
-            <a href="documents/PublicationList_djkim_20221009.pdf">
-              Selected Publications List (Oct 2022)
+            <a href="documents/PublicationList_selected.pdf">
+              Five Selected Scientific Publications
             </a>
           </li>
           <li>
-            <a href="documents/publist.pdf">
-              Full Publication List
+            <a href="documents/3.paper_list.pdf">
+              List of Scientific Publications
             </a>
           </li>
         </ul>
@@ -258,7 +258,7 @@ title: Home
       </ul>
     </div>
     <p class="footer-note">
-      Last updated: Jan 2026
+      Last updated: Dec 2026
     </p>
   </section>
 </div>
